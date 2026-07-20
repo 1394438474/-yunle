@@ -1,0 +1,11 @@
+from .system import router as system
+from .stocks import router as stocks
+from .earnings import router as earnings
+from .schedule import router as schedule
+from .weather import router as weather
+from .workflow import router as workflow
+from .projects import router as projects
+from .design import router as design
+from .dev import router as dev
+from .productivity import router as productivity
+from .offline import router as offline

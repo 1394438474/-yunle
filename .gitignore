@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+*.lock
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.venv/
+.env
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+
+# SSL/Keys
+*.pem
+*.key
+*.crt
