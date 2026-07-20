@@ -1,5 +1,11 @@
 # yunle
 
+[![License](https://img.shields.io/github/license/1394438474/-yunle)](https://github.com/1394438474/-yunle/blob/master/LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/1394438474/-yunle)](https://github.com/1394438474/-yunle/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/1394438474/-yunle)](https://github.com/1394438474/-yunle/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/1394438474/-yunle)](https://github.com/1394438474/-yunle/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/1394438474/-yunle)](https://github.com/1394438474/-yunle/pulls)
+
 yunle 是一个基于 AI 的下一代操作系统，提供语音交互、AI 写作、代码生成、图片生成、视频生成等丰富功能。
 
 ## 功能特性
@@ -111,6 +117,12 @@ yunle/
 │   ├── services/       # 业务逻辑
 │   ├── main.py         # FastAPI入口
 │   └── config.py       # 配置文件
+├── .github/            # GitHub配置
+│   └── ISSUE_TEMPLATE/ # Issue模板
+├── CONTRIBUTING.md     # 贡献指南
+├── CODE_OF_CONDUCT.md  # 行为准则
+├── SECURITY.md         # 安全策略
+├── LICENSE             # 许可证
 └── README.md
 ```
 
@@ -132,17 +144,26 @@ AGENS_API_KEY=your-api-key
 
 ## 贡献指南
 
-欢迎贡献代码！请遵循以下流程：
+欢迎贡献代码！请阅读我们的 [贡献指南](CONTRIBUTING.md) 了解详细流程。
 
+### 贡献流程
 1. Fork 本仓库
 2. 创建特性分支 (`git checkout -b feature/your-feature`)
-3. 提交更改 (`git commit -m 'Add some feature'`)
+3. 提交更改（使用 [Conventional Commits](https://www.conventionalcommits.org/) 格式）
 4. 推送到分支 (`git push origin feature/your-feature`)
 5. 创建 Pull Request
 
+## 行为准则
+
+我们致力于营造一个友好、开放和包容的社区。请阅读并遵守我们的 [行为准则](CODE_OF_CONDUCT.md)。
+
+## 安全
+
+如果您发现安全漏洞，请阅读我们的 [安全策略](SECURITY.md) 了解如何报告。
+
 ## 许可证
 
-MIT License
+MIT License - 详见 [LICENSE](LICENSE)
 
 ## 致谢
 
@@ -150,3 +171,8 @@ MIT License
 - FastAPI - 后端框架
 - Element Plus - UI组件库
 - Agens API - AI能力支持
+
+## 联系方式
+
+- GitHub: [https://github.com/1394438474/-yunle](https://github.com/1394438474/-yunle)
+- Issues: [https://github.com/1394438474/-yunle/issues](https://github.com/1394438474/-yunle/issues)
